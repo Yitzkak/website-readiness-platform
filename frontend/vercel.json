@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://warp-worker.fly.dev/api/$1" }
+  ]
+}

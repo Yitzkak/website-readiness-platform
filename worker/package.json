@@ -1,0 +1,17 @@
+{
+  "name": "warp-worker",
+  "version": "0.1.0",
+  "description": "Worker service — Playwright crawler + Audits",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^5.0.0",
+    "playwright": "^1.50.0",
+    "uuid": "^10.0.0"
+  }
+}

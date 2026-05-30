@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Readiness Platform</title>
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏗️</text></svg>">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🏗️ Website Readiness Platform</h1>
+      <p>Check if your site is ready for AdSense approval — and fix your internal linking</p>
+    </header>
+
+    <!-- Form -->
+    <div class="audit-form">
+      <form id="audit-form">
+        <div class="form-row">
+          <input
+            type="url"
+            id="url-input"
+            placeholder="e.g. example.com"
+            autocomplete="off"
+            spellcheck="false"
+            required
+          >
+          <label>
+            <input type="checkbox" id="full-audit">
+            Full audit
+          </label>
+          <button type="submit" id="submit-btn">Run Audit</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Past crawl lookup -->
+    <div class="audit-form" style="margin-top: 0; border-top: 0;">
+      <div class="form-row">
+        <input
+          type="text"
+          id="crawl-id-input"
+          placeholder="Paste a crawl ID to view past results"
+          autocomplete="off"
+          style="flex: 1; min-width: 200px; background: #0f172a; border: 1px solid var(--card-border); border-radius: var(--radius-sm); color: var(--text); padding: 0.75rem 1rem; font-size: 0.95rem; outline: none;"
+        >
+        <button type="button" id="lookup-btn" style="background: var(--slate); color: white; border: none; border-radius: var(--radius-sm); padding: 0.75rem 1.5rem; font-size: 0.95rem; font-weight: 600; cursor: pointer;">Lookup</button>
+      </div>
+    </div>
+
+    <!-- Error -->
+    <div class="error-box" id="error"></div>
+
+    <!-- Loading -->
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Crawling site and running checks...</p>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="empty-state">
+      <h3>Enter a URL to start</h3>
+      <p>Get a detailed AdSense readiness score and internal linking audit</p>
+    </div>
+
+    <!-- Results -->
+    <div id="results" style="display: none"></div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
